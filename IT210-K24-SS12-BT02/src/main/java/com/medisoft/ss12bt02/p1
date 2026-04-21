@@ -1,0 +1,11 @@
+Trong Spring Boot, khi thêm các thư viện thuộc hệ sinh thái Spring (ví dụ: spring-boot-starter-validation, spring-boot-starter-web), ta thường không cần ghi rõ số phiên bản. Lý do là:
+
+Spring Boot sử dụng Dependency Management thông qua Spring Boot BOM (Bill of Materials). BOM định nghĩa sẵn phiên bản tương thích cho tất cả các thư viện trong hệ sinh thái Spring.
+
+Khi bạn khai báo một Starter, Gradle/Maven sẽ tự động lấy phiên bản phù hợp từ BOM, đảm bảo các thư viện không bị xung đột.
+
+Điều này giúp bạn tránh tình trạng “version hell” – khi các dependency không khớp phiên bản gây lỗi build hoặc runtime.
+
+
+p2 là cấu hinh lai dependencies trong build.gradle nhưng trong quá trình tạo mới project co muc chon
+dependencies nên tạo mới project
